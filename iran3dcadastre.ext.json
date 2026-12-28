@@ -2,7 +2,7 @@
   "type": "CityJSONExtension",
   "name": "Iran3DCadastre",
   "description": "Draft implementation of integrated Iranian LADM and CityGML Core, Building, Tunnel and Transportation from supplied XMI. Pilot, not full profile conformity.",
-  "url": "https://example.org/iran3dcadastre/0.1.0/iran3dcadastre.ext.json",
+  "url": "https://raw.githubusercontent.com/ArefZamiri/EXT/main/iran3dcadastre.ext.json",
   "version": "0.1.0",
   "versionCityJSON": "2.0",
   "extraAttributes": {
